@@ -86,7 +86,7 @@ The dataset contains the following variables:
 
 ## 🖼️ Dashboard Preview
 
-### Heart Disease Analysis Dashboard
+### ❤️ Heart Disease Analysis Dashboard
 
 ![Heart Disease Analysis Dashboard](Dashboard%20Screenshots/heart-disease-dashboard.png)
 
